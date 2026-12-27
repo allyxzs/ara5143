@@ -1,0 +1,33 @@
+{
+ "n": 5143,
+ "name": "Speedruns Guide",
+ "function": "Interactive speedruns guide with educational guidance, myths and truths and FAQs",
+ "palette": "#48bfe3",
+ "layout": "cabinet",
+ "port": 51430,
+ "defaults": [
+  28.0,
+  7.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  21.0,
+  2.33,
+  16.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (speedrun attempts)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"66\" r=\"38\" fill=\"none\" stroke=\"#48bfe3\" stroke-width=\"6\"/><path d=\"M60 66 L60 42 M60 66 L80 76 M48 18 h24 M60 18 v10\" fill=\"none\" stroke=\"#48bfe3\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
